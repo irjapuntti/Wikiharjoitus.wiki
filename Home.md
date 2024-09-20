@@ -10,6 +10,7 @@ Sivut tehdään Markdown sivunkielellä. Niiden tietotyyppi `.md`. Kieli perustu
 `_` | Kursivointi | `VAIHTO` + `-` | Alaviiva | Underline
 `>` | Kursivointi | `VAIHTO` + `<` | Oikea kulmasulku | Right Angle bracket
 `:` | Emoji | `VAIHTO` + `.` < | Kaksoispiste | Colon
-` | Koodi | `VAIHTO` + `´`, `VÄLI` | Välilyönti | Space
+` | Koodi | `VAIHTO` + `´`, `VÄLI` | Aksent grav | Back tick
+Kun tarvitaan pidempi koodilohko se tehdään kirjoittamalla 3 Back tick -merkkiä ja niiden perään ohjelmointikielen nimi. Kun koodilohko päättyy, sen perään tulee taas 3 back tick-merkkiä.
 
 
