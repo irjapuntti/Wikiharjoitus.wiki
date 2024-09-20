@@ -8,8 +8,8 @@ Sivut tehdään Markdown sivunkielellä. Niiden tietotyyppi `.md`. Kieli perustu
 `*` | Ranskalainen viiva (luettelomerkki) | `VAIHTO` + `'` | Asteriski | Star
 `**` | Lihavointi | `VAIHTO` + `'`,`VAIHTO` + `'` | | |
 `_` | Kursivointi | `VAIHTO` + `-` | Alaviiva | Underline
-`>` | Kursivointi | `VAIHTO` + `<`
-`:` | Emoji | `VAIHTO` + `.`
-` | Koodi | `VAIHTO` + `´`, `VÄLI`
+`>` | Kursivointi | `VAIHTO` + `<` | Oikea kulmasulku | Right Angle bracket
+`:` | Emoji | `VAIHTO` + `.` < | Kaksoispiste | Colon
+` | Koodi | `VAIHTO` + `´`, `VÄLI` | Välilyönti | Space
 
 
